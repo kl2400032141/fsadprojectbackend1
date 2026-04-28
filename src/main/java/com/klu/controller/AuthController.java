@@ -14,7 +14,7 @@ import java.util.Map;
 import java.util.HashMap;
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:3030")
+@CrossOrigin(origins = "http://localhost:5173")
 public class AuthController {
     @Autowired
     private AuthService authService;
